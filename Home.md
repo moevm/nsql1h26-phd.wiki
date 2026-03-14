@@ -1,4 +1,5 @@
-<img width="1584" height="20954" alt="maket" src="https://github.com/user-attachments/assets/8b67f891-0f7c-44b5-867c-3d743d9d82b5" />
+<img width="1597" height="20954" alt="maket" src="https://github.com/user-attachments/assets/cb30b452-7a7f-4948-baf6-9aabb82b7ff0" />
+
 
 # 1. Общая информация о проекте 
 
