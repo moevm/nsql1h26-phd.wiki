@@ -195,7 +195,7 @@
 
 ## Графическое представление
 
-<img width="800" alt="arango_model" src="https://github.com/moevm/nsql1h26-phd/blob/main/assets/model.png" />
+![model](https://github.com/moevm/nsql1h26-phd/blob/main/assets/model.png)
 
 ## Описание назначений коллекций, типов данных, сущностей и примеры данных
 
