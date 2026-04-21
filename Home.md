@@ -195,7 +195,7 @@
 
 ## Графическое представление
 
-![model](https://github.com/user-attachments/assets/1ae3bf2e-4a5f-472b-bdee-bcd268cde2cb)
+<img width="800" style="max-width: 100%; height: auto;" alt="arango_model" src="https://github.com/user-attachments/assets/1ae3bf2e-4a5f-472b-bdee-bcd268cde2cb" />
 
 ## Описание назначений коллекций, типов данных, сущностей и примеры данных
 
