@@ -195,8 +195,7 @@
 
 ## Графическое представление
 
-<img width="800" style="max-width: 100%; height: auto;" alt="arango_model" src="https://github.com/user-attachments/assets/1ae3bf2e-4a5f-472b-bdee-bcd268cde2cb" />
-
+![arango_model](https://github.com/moevm/nsql1h26-phd/blob/main/assets/model.png)
 ## Описание назначений коллекций, типов данных, сущностей и примеры данных
 
 ### Коллекция `dissertation`
